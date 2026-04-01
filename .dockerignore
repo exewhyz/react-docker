@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+Dockerfile*
+.git
+.gitignore
+README.md
+docker-compose*.yml
